@@ -1,6 +1,6 @@
 {
   "name": "Taller Claude API y Agentes",
-  "image": "https://microsoft.com",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
   "features": {
     "ghcr.io/devcontainers/features/node:1": {
       "version": "20"
