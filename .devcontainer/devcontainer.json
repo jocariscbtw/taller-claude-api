@@ -1,0 +1,21 @@
+{
+  "name": "Taller Claude API y Agentes",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "postCreateCommand": "npm install -g @anthropic-ai/claude-code && pip install --upgrade pip && pip install claude-agent-sdk anthropic pydantic pytest ipykernel",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  }
+}
